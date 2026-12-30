@@ -941,6 +941,16 @@ pub static CHINESE: &[(&str, &str)] = &[
     ("Gestures", "手势"),
     ("Hide gesture pills", "隐藏手势条"),
     ("The swipes still work where the pills were", "原来手势条所在的位置仍可滑动"),
+    ("Double-tap to wake", "双击亮屏"),
+    (
+        "Wake the screen by double-tapping it while it is off",
+        "息屏时双击屏幕唤醒",
+    ),
+    ("Double-tap to sleep", "双击熄屏"),
+    (
+        "Turn the screen off by double-tapping an empty spot on the home or lock screen",
+        "双击主屏幕或锁屏空白处熄屏",
+    ),
     ("Appearance", "外观"),
     ("Dark", "深色"),
     ("Light", "浅色"),

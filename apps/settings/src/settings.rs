@@ -1383,6 +1383,7 @@ impl Settings {
         cx.spawn(async move |cx| {
             idle_power::probe_sleeps().await;
             crate::light_sensor::probe().await;
+            crate::touch_wake::probe();
             let _ = sleeps.update(cx, |_, cx| cx.notify());
         })
         .detach();

@@ -28,6 +28,7 @@ mod props;
 mod push;
 mod settings;
 mod tones;
+mod touch_wake;
 mod values;
 mod wallhaven;
 mod wallpaper;
